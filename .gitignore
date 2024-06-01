@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data
+data/*.csv
+data/*.zip
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+venv/
+.env
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/

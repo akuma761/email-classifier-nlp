@@ -1,0 +1,109 @@
+2026-07-01 20:27:50,289 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.154:5001
+2026-07-01 20:27:50,289 [INFO] [33mPress CTRL+C to quit[0m
+2026-07-01 20:27:50,290 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:27:57,461 [WARNING]  * Debugger is active!
+2026-07-01 20:27:57,468 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:28:12,106 [INFO] 127.0.0.1 - - [01/Jul/2026 20:28:12] "[31m[1mGET /api/train HTTP/1.1[0m" 405 -
+2026-07-01 20:28:19,912 [INFO] Loading data...
+2026-07-01 20:28:19,912 [INFO] 127.0.0.1 - - [01/Jul/2026 20:28:19] "POST /api/train HTTP/1.1" 200 -
+2026-07-01 20:28:19,972 [INFO] Cleaning text...
+2026-07-01 20:28:20,290 [INFO] Building tokenizer...
+2026-07-01 20:28:20,331 [INFO] Vocab size: 4006
+2026-07-01 20:28:20,331 [INFO] Preparing sequences...
+2026-07-01 20:28:20,372 [INFO] Train shape: (957, 50), Test shape: (957, 50)
+2026-07-01 20:28:20,373 [INFO] Training Bi-LSTM model...
+2026-07-01 20:28:20,586 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-01 20:28:21,548 [ERROR] Training failed
+Traceback (most recent call last):
+  File "C:\Users\amit_\email-classifier\run_phishing.py", line 73, in task
+    _train(epochs, batch_size)
+  File "C:\Users\amit_\email-classifier\run_phishing.py", line 51, in _train
+    model, history = train_model(x_train, y_train, x_test, y_test, vocab_size,
+  File "C:\Users\amit_\email-classifier\src_phishing\train.py", line 18, in train_model
+    history = model.fit(
+  File "C:\Users\amit_\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\amit_\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\keras\src\backend\tensorflow\nn.py", line 776, in binary_crossentropy
+    raise ValueError(
+ValueError: Arguments `target` and `output` must have the same rank (ndim). Received: target.shape=(None,), output.shape=(None, 50, 1)
+2026-07-01 20:28:21,582 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\utils\\traceback_utils.py', reloading
+2026-07-01 20:28:21,616 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\backend\\tensorflow\\nn.py', reloading
+2026-07-01 20:28:22,967 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:28:31,426 [WARNING]  * Debugger is active!
+2026-07-01 20:28:31,438 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:50:35,050 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\model.py', reloading
+2026-07-01 23:50:38,857 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:50:55,582 [WARNING]  * Debugger is active!
+2026-07-01 23:50:55,585 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:53:24,350 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.154:5001
+2026-07-01 23:53:24,350 [INFO] [33mPress CTRL+C to quit[0m
+2026-07-01 23:53:24,364 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:53:31,187 [WARNING]  * Debugger is active!
+2026-07-01 23:53:31,199 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:54:54,756 [INFO] Loading data...
+2026-07-01 23:54:54,757 [INFO] 127.0.0.1 - - [01/Jul/2026 23:54:54] "POST /api/train HTTP/1.1" 200 -
+2026-07-01 23:54:54,797 [INFO] Cleaning text...
+2026-07-01 23:54:55,240 [INFO] Building tokenizer...
+2026-07-01 23:54:55,283 [INFO] Vocab size: 4006
+2026-07-01 23:54:55,285 [INFO] Preparing sequences...
+2026-07-01 23:54:55,328 [INFO] Train shape: (957, 50), Test shape: (957, 50)
+2026-07-01 23:54:55,330 [INFO] Training Bi-LSTM model...
+2026-07-01 23:54:55,381 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\layers\\core\\embedding.py', reloading
+2026-07-01 23:54:55,532 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-01 23:54:58,687 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:55:05,285 [WARNING]  * Debugger is active!
+2026-07-01 23:55:05,294 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:57:39,312 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\model.py', reloading
+2026-07-01 23:57:40,879 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:57:47,926 [WARNING]  * Debugger is active!
+2026-07-01 23:57:47,941 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:57:57,328 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run_phishing.py', reloading
+2026-07-01 23:57:58,249 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:58:28,846 [INFO] Loading data...
+2026-07-01 23:58:28,847 [INFO] 127.0.0.1 - - [01/Jul/2026 23:58:28] "POST /api/train HTTP/1.1" 200 -
+2026-07-01 23:58:28,865 [INFO] Cleaning text...
+2026-07-01 23:58:29,067 [INFO] Building tokenizer...
+2026-07-01 23:58:29,091 [INFO] Vocab size: 4006
+2026-07-01 23:58:29,091 [INFO] Preparing sequences...
+2026-07-01 23:58:29,126 [INFO] Train shape: (957, 50), Test shape: (957, 50)
+2026-07-01 23:58:29,126 [INFO] Training Bi-LSTM model...
+2026-07-01 23:58:29,184 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-01 23:58:54,555 [WARNING] You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-07-01 23:58:56,070 [INFO] Training complete
+2026-07-02 00:02:18,245 [INFO] 127.0.0.1 - - [02/Jul/2026 00:02:18] "[31m[1mGET /api/predict HTTP/1.1[0m" 405 -
+2026-07-02 00:02:24,384 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 00:02:25,209 [INFO] 127.0.0.1 - - [02/Jul/2026 00:02:25] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 00:03:44,531 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 00:03:46,659 [INFO] 127.0.0.1 - - [02/Jul/2026 00:03:46] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 00:07:30,880 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 00:07:31,489 [INFO] 127.0.0.1 - - [02/Jul/2026 00:07:31] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 01:21:56,444 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 01:21:58,295 [INFO] 127.0.0.1 - - [02/Jul/2026 01:21:58] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 01:22:57,990 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 01:22:59,182 [WARNING] 5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000001EE38C0EEF0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+2026-07-02 01:22:59,264 [INFO] 127.0.0.1 - - [02/Jul/2026 01:22:59] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 01:23:40,238 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 01:23:41,409 [WARNING] 6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000001EE38C2EDD0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+2026-07-02 01:23:41,491 [INFO] 127.0.0.1 - - [02/Jul/2026 01:23:41] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 01:58:49,762 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.154:5001
+2026-07-02 01:58:49,762 [INFO] [33mPress CTRL+C to quit[0m
+2026-07-02 01:59:14,711 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-02 01:59:14,718 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 01:59:15,700 [INFO] 127.0.0.1 - - [02/Jul/2026 01:59:15] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 01:59:30,128 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 01:59:30,797 [INFO] 127.0.0.1 - - [02/Jul/2026 01:59:30] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 02:00:47,686 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-02 02:00:48,316 [INFO] 127.0.0.1 - - [02/Jul/2026 02:00:48] "POST /api/predict HTTP/1.1" 200 -
+2026-07-02 02:20:40,847 [INFO] 127.0.0.1 - - [02/Jul/2026 02:20:40] "[31m[1mPOST /api/metrics HTTP/1.1[0m" 405 -
+2026-07-02 02:20:54,070 [INFO] 127.0.0.1 - - [02/Jul/2026 02:20:54] "GET /api/metrics HTTP/1.1" 200 -
+2026-07-02 02:21:44,156 [INFO] 127.0.0.1 - - [02/Jul/2026 02:21:44] "[33mGET /api/plots/<name> HTTP/1.1[0m" 404 -
+2026-07-02 02:27:53,690 [INFO] 127.0.0.1 - - [02/Jul/2026 02:27:53] "GET /api/plots/acc_loss.png HTTP/1.1" 200 -

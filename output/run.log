@@ -1,0 +1,306 @@
+2026-06-30 23:34:01,703 [INFO] Loading data...
+2026-06-30 23:34:01,731 [INFO] Cleaning text...
+2026-06-30 23:34:01,771 [INFO] Building tokenizer...
+2026-06-30 23:34:01,780 [INFO] Preparing sequences...
+2026-06-30 23:34:01,787 [INFO] Train shape: (957, 30), Test shape: (957, 30)
+2026-06-30 23:34:01,787 [INFO] Spam ratio — Train: 0.127, Test: 0.127
+2026-06-30 23:34:01,787 [INFO] Training model...
+2026-06-30 23:34:01,941 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-06-30 23:34:10,151 [INFO] Done
+2026-06-30 23:41:43,416 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.154:5000
+2026-06-30 23:41:43,416 [INFO] [33mPress CTRL+C to quit[0m
+2026-06-30 23:41:43,516 [INFO]  * Restarting with watchdog (windowsapi)
+2026-06-30 23:41:49,181 [WARNING]  * Debugger is active!
+2026-06-30 23:41:49,193 [INFO]  * Debugger PIN: 359-270-351
+2026-06-30 23:42:11,647 [INFO] Loading data...
+2026-06-30 23:42:11,649 [INFO] 127.0.0.1 - - [30/Jun/2026 23:42:11] "POST /api/train HTTP/1.1" 200 -
+2026-06-30 23:42:11,672 [INFO] Cleaning text...
+2026-06-30 23:42:11,732 [INFO] Building tokenizer...
+2026-06-30 23:42:11,742 [INFO] Preparing sequences...
+2026-06-30 23:42:11,761 [INFO] Train shape: (957, 30), Test shape: (957, 30)
+2026-06-30 23:42:11,762 [INFO] Spam ratio — Train: 0.127, Test: 0.127
+2026-06-30 23:42:11,762 [INFO] Training model...
+2026-06-30 23:42:11,994 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-06-30 23:42:21,078 [WARNING] You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-06-30 23:42:21,746 [INFO] Training complete
+2026-07-01 00:14:40,823 [INFO] 127.0.0.1 - - [01/Jul/2026 00:14:40] "GET /api/metrics HTTP/1.1" 200 -
+2026-07-01 00:15:08,867 [INFO] 127.0.0.1 - - [01/Jul/2026 00:15:08] "GET /api/plots/acc_loss.png HTTP/1.1" 200 -
+2026-07-01 00:18:56,002 [INFO] 127.0.0.1 - - [01/Jul/2026 00:18:56] "[31m[1mGET /api/predict HTTP/1.1[0m" 405 -
+2026-07-01 00:19:14,544 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-01 00:19:15,130 [INFO] 127.0.0.1 - - [01/Jul/2026 00:19:15] "POST /api/predict HTTP/1.1" 200 -
+2026-07-01 00:19:54,966 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-01 00:19:56,630 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 00:20:04,646 [WARNING]  * Debugger is active!
+2026-07-01 00:20:04,646 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 00:23:42,649 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\train.py', reloading
+2026-07-01 00:23:43,665 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 00:23:50,604 [WARNING]  * Debugger is active!
+2026-07-01 00:23:50,614 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 01:54:22,751 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\__init__.py', reloading
+2026-07-01 01:54:25,418 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 01:55:44,310 [WARNING]  * Debugger is active!
+2026-07-01 01:55:44,321 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 02:35:15,489 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\investigate.py', reloading
+2026-07-01 02:35:15,492 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\investigate.py', reloading
+2026-07-01 02:35:17,335 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 02:35:26,441 [WARNING]  * Debugger is active!
+2026-07-01 02:35:26,453 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 02:52:12,533 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-01 02:52:12,542 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\train.py', reloading
+2026-07-01 02:52:13,965 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 02:52:22,005 [WARNING]  * Debugger is active!
+2026-07-01 02:52:22,012 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 14:06:22,939 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\site-packages\\pip\\_vendor\\chardet\\gb2312prober.py', reloading
+2026-07-01 14:06:28,823 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 14:08:03,912 [WARNING]  * Debugger is active!
+2026-07-01 14:08:03,923 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:31:48,761 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-01 19:31:53,038 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:34:03,167 [WARNING]  * Debugger is active!
+2026-07-01 19:34:03,175 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:34:21,684 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\test_bpe.py', reloading
+2026-07-01 19:34:23,001 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:34:34,068 [WARNING]  * Debugger is active!
+2026-07-01 19:34:34,088 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:35:08,777 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\test_clean.py', reloading
+2026-07-01 19:35:10,070 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:35:22,582 [WARNING]  * Debugger is active!
+2026-07-01 19:35:22,592 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:35:23,698 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\test_hex.py', reloading
+2026-07-01 19:35:25,153 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:35:34,817 [WARNING]  * Debugger is active!
+2026-07-01 19:35:34,830 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:35:49,504 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-01 19:35:49,506 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-01 19:35:51,041 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:36:00,312 [WARNING]  * Debugger is active!
+2026-07-01 19:36:00,334 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:36:18,633 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\test_bpe.py', reloading
+2026-07-01 19:36:19,701 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:36:29,339 [WARNING]  * Debugger is active!
+2026-07-01 19:36:29,350 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:36:39,522 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\test_bpe.py', reloading
+2026-07-01 19:36:40,838 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:36:50,908 [WARNING]  * Debugger is active!
+2026-07-01 19:36:50,908 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 19:59:40,735 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.154:5000
+2026-07-01 19:59:40,735 [INFO] [33mPress CTRL+C to quit[0m
+2026-07-01 19:59:40,753 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 19:59:48,361 [WARNING]  * Debugger is active!
+2026-07-01 19:59:48,369 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:01:58,532 [INFO] Loading data...
+2026-07-01 20:01:58,534 [INFO] 127.0.0.1 - - [01/Jul/2026 20:01:58] "POST /api/train HTTP/1.1" 200 -
+2026-07-01 20:01:58,571 [INFO] Cleaning text...
+2026-07-01 20:01:58,679 [INFO] Building tokenizer...
+2026-07-01 20:01:58,905 [INFO] Preparing sequences...
+2026-07-01 20:01:58,953 [INFO] Train shape: (957, 50), Test shape: (957, 50)
+2026-07-01 20:01:58,953 [INFO] Spam ratio — Train: 0.127, Test: 0.127
+2026-07-01 20:01:58,953 [INFO] Training model...
+2026-07-01 20:01:59,032 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\layers\\core\\embedding.py', reloading
+2026-07-01 20:01:59,159 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-01 20:02:00,395 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:02:06,782 [WARNING]  * Debugger is active!
+2026-07-01 20:02:06,782 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:03:39,907 [INFO] Loading data...
+2026-07-01 20:03:39,908 [INFO] 127.0.0.1 - - [01/Jul/2026 20:03:39] "POST /api/train HTTP/1.1" 200 -
+2026-07-01 20:03:39,930 [INFO] Cleaning text...
+2026-07-01 20:03:40,018 [INFO] Building tokenizer...
+2026-07-01 20:03:40,161 [INFO] Preparing sequences...
+2026-07-01 20:03:40,199 [INFO] Train shape: (957, 50), Test shape: (957, 50)
+2026-07-01 20:03:40,199 [INFO] Spam ratio — Train: 0.127, Test: 0.127
+2026-07-01 20:03:40,199 [INFO] Training model...
+2026-07-01 20:03:40,266 [WARNING] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-01 20:03:51,584 [WARNING] You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-07-01 20:03:52,715 [INFO] Training complete
+2026-07-01 20:04:22,078 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-01 20:04:22,523 [INFO] 127.0.0.1 - - [01/Jul/2026 20:04:22] "POST /api/predict HTTP/1.1" 200 -
+2026-07-01 20:12:24,250 [WARNING] Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2026-07-01 20:12:24,962 [INFO] 127.0.0.1 - - [01/Jul/2026 20:12:24] "POST /api/predict HTTP/1.1" 200 -
+2026-07-01 20:15:47,201 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\site-packages\\_distutils_hack\\__init__.py', reloading
+2026-07-01 20:15:51,274 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:16:04,787 [WARNING]  * Debugger is active!
+2026-07-01 20:16:04,803 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:20:11,382 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\__init__.py', reloading
+2026-07-01 20:20:11,385 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\__init__.py', reloading
+2026-07-01 20:20:15,641 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:20:33,225 [WARNING]  * Debugger is active!
+2026-07-01 20:20:33,238 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:20:35,397 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\preprocess.py', reloading
+2026-07-01 20:20:35,398 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\preprocess.py', reloading
+2026-07-01 20:20:37,205 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:20:50,161 [WARNING]  * Debugger is active!
+2026-07-01 20:20:50,175 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:20:55,898 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-01 20:20:55,899 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-01 20:20:57,817 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:21:13,439 [WARNING]  * Debugger is active!
+2026-07-01 20:21:13,458 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 20:28:21,582 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\utils\\traceback_utils.py', reloading
+2026-07-01 20:28:22,727 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 20:28:31,346 [WARNING]  * Debugger is active!
+2026-07-01 20:28:31,346 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:50:35,048 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\model.py', reloading
+2026-07-01 23:50:38,854 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:50:55,569 [WARNING]  * Debugger is active!
+2026-07-01 23:50:55,585 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:53:24,331 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\utf_16_le.py', reloading
+2026-07-01 23:53:25,130 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:53:32,218 [WARNING]  * Debugger is active!
+2026-07-01 23:53:32,222 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:54:55,335 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\keras\\src\\layers\\core\\embedding.py', reloading
+2026-07-01 23:54:56,520 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:55:03,392 [WARNING]  * Debugger is active!
+2026-07-01 23:55:03,401 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:57:39,311 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\model.py', reloading
+2026-07-01 23:57:40,516 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:57:47,878 [WARNING]  * Debugger is active!
+2026-07-01 23:57:47,884 [INFO]  * Debugger PIN: 359-270-351
+2026-07-01 23:57:57,328 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run_phishing.py', reloading
+2026-07-01 23:57:58,230 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-01 23:58:06,395 [WARNING]  * Debugger is active!
+2026-07-01 23:58:06,403 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 00:06:09,190 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\site-packages\\_distutils_hack\\__init__.py', reloading
+2026-07-02 00:06:14,140 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 00:06:26,531 [WARNING]  * Debugger is active!
+2026-07-02 00:06:26,536 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 00:08:53,632 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pandas\\util\\_decorators.py', reloading
+2026-07-02 00:08:53,658 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pandas\\io\\parsers\\readers.py', reloading
+2026-07-02 00:08:53,682 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pandas\\io\\parsers\\c_parser_wrapper.py', reloading
+2026-07-02 00:08:55,022 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 00:09:05,961 [WARNING]  * Debugger is active!
+2026-07-02 00:09:05,971 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 00:11:08,029 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\train.py', reloading
+2026-07-02 00:11:09,338 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 00:11:19,542 [WARNING]  * Debugger is active!
+2026-07-02 00:11:19,564 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 00:16:07,832 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run.py', reloading
+2026-07-02 00:16:08,346 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pandas\\core\\indexes\\base.py', reloading
+2026-07-02 00:16:08,385 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pandas\\io\\parsers\\readers.py', reloading
+2026-07-02 00:16:08,536 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\framework\\registry.py', reloading
+2026-07-02 00:16:08,545 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\framework\\ops.py', reloading
+2026-07-02 00:16:08,552 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\dtensor\\python\\api.py', reloading
+2026-07-02 00:16:08,560 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\array_ops.py', reloading
+2026-07-02 00:16:08,560 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\list_ops.py', reloading
+2026-07-02 00:16:08,560 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\math_ops.py', reloading
+2026-07-02 00:16:08,569 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\autograph\\utils\\ag_logging.py', reloading
+2026-07-02 00:16:08,569 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\control_flow_ops.py', reloading
+2026-07-02 00:16:08,569 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\framework\\auto_control_deps.py', reloading
+2026-07-02 00:16:08,577 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\state_grad.py', reloading
+2026-07-02 00:16:08,577 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\resource_variable_ops.py', reloading
+2026-07-02 00:16:08,577 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\random_ops.py', reloading
+2026-07-02 00:16:08,585 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\cond_v2.py', reloading
+2026-07-02 00:16:08,593 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\while_v2.py', reloading
+2026-07-02 00:16:08,609 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\check_ops.py', reloading
+2026-07-02 00:16:08,618 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\nn_grad.py', reloading
+2026-07-02 00:16:08,618 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\bitwise_ops.py', reloading
+2026-07-02 00:16:08,618 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\stateless_random_ops.py', reloading
+2026-07-02 00:16:08,618 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\nn_ops.py', reloading
+2026-07-02 00:16:08,618 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\composite_tensor_ops.py', reloading
+2026-07-02 00:16:08,625 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ragged\\ragged_math_ops.py', reloading
+2026-07-02 00:16:08,625 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ragged\\ragged_array_ops.py', reloading
+2026-07-02 00:16:08,625 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ragged\\ragged_gather_ops.py', reloading
+2026-07-02 00:16:08,625 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\string_ops.py', reloading
+2026-07-02 00:16:08,625 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\logging_ops.py', reloading
+2026-07-02 00:16:08,633 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\special_math_ops.py', reloading
+2026-07-02 00:16:08,633 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ragged\\ragged_conversion_ops.py', reloading
+2026-07-02 00:16:08,633 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\clip_ops.py', reloading
+2026-07-02 00:16:08,633 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\data_flow_grad.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\tpu\\ops\\tpu_ops.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\compiler\\jit\\ops\\xla_ops_grad.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\array_grad.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\control_flow_grad.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\cudnn_rnn_grad.py', reloading
+2026-07-02 00:16:08,875 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\image_grad.py', reloading
+2026-07-02 00:16:08,879 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\io_ops.py', reloading
+2026-07-02 00:16:08,883 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\linalg_grad.py', reloading
+2026-07-02 00:16:08,885 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\lookup_grad.py', reloading
+2026-07-02 00:16:08,887 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\manip_grad.py', reloading
+2026-07-02 00:16:08,891 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\math_grad.py', reloading
+2026-07-02 00:16:08,891 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\nccl_ops.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\optional_grad.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\parsing_grad.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\proto_ops.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\random_grad.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\rnn_grad.py', reloading
+2026-07-02 00:16:08,893 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\sdca_ops.py', reloading
+2026-07-02 00:16:08,895 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\sets_impl.py', reloading
+2026-07-02 00:16:08,895 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\sparse_grad.py', reloading
+2026-07-02 00:16:08,895 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\tensor_array_grad.py', reloading
+2026-07-02 00:16:08,900 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\linalg\\sparse\\sparse_csr_matrix_grad.py', reloading
+2026-07-02 00:16:08,902 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\signal\\fft_ops.py', reloading
+2026-07-02 00:16:08,903 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\training\\checkpoint_ops.py', reloading
+2026-07-02 00:16:08,907 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\compiler\\tf2xla\\python\\xla.py', reloading
+2026-07-02 00:16:08,908 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ctc_ops.py', reloading
+2026-07-02 00:16:08,908 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\nn_fused_batch_norm_grad.py', reloading
+2026-07-02 00:16:08,908 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ref_variable.py', reloading
+2026-07-02 00:16:08,908 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\image_ops_impl.py', reloading
+2026-07-02 00:16:08,911 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\image_ops.py', reloading
+2026-07-02 00:16:08,914 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\ragged\\ragged_tensor.py', reloading
+2026-07-02 00:16:08,916 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\compat\\v2_compat.py', reloading
+2026-07-02 00:16:08,917 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\training\\saver.py', reloading
+2026-07-02 00:16:08,919 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\ops\\script_ops.py', reloading
+2026-07-02 00:16:08,921 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\ops\\dataset_ops.py', reloading
+2026-07-02 00:16:08,921 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\experimental\\ops\\counter.py', reloading
+2026-07-02 00:16:08,923 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\ops\\readers.py', reloading
+2026-07-02 00:16:08,923 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\experimental\\ops\\interleave_ops.py', reloading
+2026-07-02 00:16:08,925 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\experimental\\ops\\random_ops.py', reloading
+2026-07-02 00:16:08,925 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\data\\experimental\\ops\\readers.py', reloading
+2026-07-02 00:16:08,928 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\google\\api_core\\_python_version_support.py', reloading
+2026-07-02 00:16:08,930 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\pyparsing\\core.py', reloading
+2026-07-02 00:16:08,931 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\tpu\\tpu.py', reloading
+2026-07-02 00:16:08,932 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\training\\queue_runner_impl.py', reloading
+2026-07-02 00:16:08,967 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\debug\\lib\\debug_gradients.py', reloading
+2026-07-02 00:16:08,980 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\debug\\lib\\dumping_callback.py', reloading
+2026-07-02 00:16:09,021 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\lite\\experimental\\microfrontend\\python\\ops\\audio_microfrontend_op.py', reloading
+2026-07-02 00:16:09,040 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\tensorflow\\python\\profiler\\internal\\flops_registry.py', reloading
+2026-07-02 00:16:09,426 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\IPython\\core\\display_functions.py', reloading
+2026-07-02 00:16:09,428 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\IPython\\lib\\display.py', reloading
+2026-07-02 00:16:09,428 [INFO]  * Detected change in 'C:\\Users\\amit_\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\site-packages\\IPython\\display.py', reloading
+2026-07-02 00:16:09,531 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\preprocess.py', reloading
+2026-07-02 00:16:09,531 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\train.py', reloading
+2026-07-02 00:16:11,049 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 00:16:30,747 [WARNING]  * Debugger is active!
+2026-07-02 00:16:30,767 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 00:18:28,504 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run_phishing.py', reloading
+2026-07-02 00:18:28,530 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-02 00:18:32,058 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 00:18:46,980 [WARNING]  * Debugger is active!
+2026-07-02 00:18:46,999 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 01:16:21,705 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-02 01:16:25,192 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 01:16:39,363 [WARNING]  * Debugger is active!
+2026-07-02 01:16:39,371 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 01:16:51,898 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\model.py', reloading
+2026-07-02 01:16:52,964 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 01:16:59,926 [WARNING]  * Debugger is active!
+2026-07-02 01:16:59,934 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 01:46:00,325 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src\\model.py', reloading
+2026-07-02 01:46:03,800 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 01:46:18,987 [WARNING]  * Debugger is active!
+2026-07-02 01:46:19,014 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 01:57:09,983 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-02 01:57:12,118 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 01:57:22,511 [WARNING]  * Debugger is active!
+2026-07-02 01:57:22,518 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 01:58:49,757 [INFO]  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\utf_16_le.py', reloading
+2026-07-02 01:58:50,471 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 01:58:55,672 [WARNING]  * Debugger is active!
+2026-07-02 01:58:55,690 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 02:19:59,451 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run.py', reloading
+2026-07-02 02:20:01,301 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 02:20:12,216 [WARNING]  * Debugger is active!
+2026-07-02 02:20:12,216 [INFO]  * Debugger PIN: 359-270-351
+2026-07-02 02:45:37,078 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\run_phishing.py', reloading
+2026-07-02 02:45:37,090 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\__init__.py', reloading
+2026-07-02 02:45:37,090 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\model.py', reloading
+2026-07-02 02:45:37,091 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\preprocess.py', reloading
+2026-07-02 02:45:37,093 [INFO]  * Detected change in 'C:\\Users\\amit_\\email-classifier\\src_phishing\\train.py', reloading
+2026-07-02 02:45:45,112 [INFO]  * Restarting with watchdog (windowsapi)
+2026-07-02 02:46:01,951 [WARNING]  * Debugger is active!
+2026-07-02 02:46:01,960 [INFO]  * Debugger PIN: 359-270-351
